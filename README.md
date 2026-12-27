@@ -158,6 +158,7 @@ my solutions on leetcode site
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -176,6 +177,7 @@ my solutions on leetcode site
 | [3498-reverse-degree-of-a-string](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -275,6 +277,7 @@ my solutions on leetcode site
 | [3871-count-commas-in-range-ii](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/osama-mahmoud-h/Leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
